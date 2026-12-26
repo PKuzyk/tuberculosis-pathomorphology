@@ -1,8 +1,8 @@
 # Публікації / Publications
 
-Каталог матеріалів, включених до цього репозитарію. Він доповнюється в міру додавання публікацій і не є повним переліком праць автора.
+Каталог публікацій за темою дослідження. Повний текст огляду 2026 року розміщено в цьому репозитарії, попередні роботи доступні за DOI. Перелік не є повним списком праць автора.
 
-This catalogue lists publications currently included in the repository and will be expanded as further items are added.
+Publications related to the research topic. The full text of the 2026 review is hosted in this repository; earlier works are available via their DOIs. This is not a complete list of the author's works.
 
 ## 2026
 
