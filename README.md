@@ -2,6 +2,8 @@
 
 **Патоморфологія туберкульозу: еволюція морфологічних патернів та оптимізація діагностики**
 
+Робоча назва дослідження / Working title
+
 Publications and supporting materials for research toward a Doctor of Sciences (DSc) degree on tuberculosis pathomorphology: evolution of morphological patterns and optimization of diagnosis.
 
 Репозитарій публікацій і супровідних матеріалів докторського дослідження з патоморфології туберкульозу. Матеріали додаються поступово, після підготовки до відкритого поширення.
@@ -16,6 +18,7 @@ Publications and supporting materials for research toward a Doctor of Sciences (
 ## Тематика / Research scope
 
 - Морфологічні патерни туберкульозу та їхня еволюція.
+- Порівняльний аналіз автопсійного матеріалу різних часових періодів / Comparative analysis of autopsy material from different time periods.
 - Просторова організація туберкульозної гранульоми.
 - Клітинний склад і молекулярні взаємодії в туберкульозному запаленні.
 - Морфологічні підходи до оптимізації діагностики туберкульозу.
