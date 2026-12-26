@@ -17,11 +17,11 @@ Publications and supporting materials for research toward a Doctor of Sciences (
 
 ## Тематика / Research scope
 
-- Морфологічні патерни туберкульозу та їхня еволюція.
+- Морфологічні патерни туберкульозу та їхня еволюція / Morphological patterns of tuberculosis and their evolution.
 - Порівняльний аналіз автопсійного матеріалу різних часових періодів / Comparative analysis of autopsy material from different time periods.
-- Просторова організація туберкульозної гранульоми.
-- Клітинний склад і молекулярні взаємодії в туберкульозному запаленні.
-- Морфологічні підходи до оптимізації діагностики туберкульозу.
+- Просторова організація туберкульозної гранульоми / Spatial organization of the tuberculous granuloma.
+- Клітинний склад і молекулярні взаємодії в туберкульозному запаленні / Cellular composition and molecular interactions in tuberculous inflammation.
+- Морфологічні підходи до оптимізації діагностики туберкульозу / Morphological approaches to optimizing tuberculosis diagnosis.
 
 ## Публікації / Publications
 
@@ -34,9 +34,9 @@ Publications and supporting materials for research toward a Doctor of Sciences (
 
 ## Подальше наповнення / Further materials
 
-У міру готовності репозитарій доповнюватиметься протоколами досліджень, кодом аналізу, ілюстраціями та додатковими матеріалами до публікацій.
+Репозитарій доповнюватиметься новими публікаціями та матеріалами до них.
 
-Research protocols, analysis code, figures and supplementary materials will be added as they become available for public release.
+New publications and related materials will be added.
 
 ## Цитування / Citation
 
