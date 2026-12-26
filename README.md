@@ -32,6 +32,8 @@ Publications and supporting materials for research toward a Doctor of Sciences (
 - Версія / Version: опублікована журнальна версія / Version of Record.
 - Ліцензія / License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+**Kuzyk P, Gychka S, Nikolaienko S.** Assessment of toll-like receptor 9 expression in immune cells in lung tissue from patients with drug-resistant tuberculosis [abstract PS-25-009]. *Virchows Archiv.* 2024;485(Suppl 1):S164. doi: [10.1007/s00428-024-03880-y](https://doi.org/10.1007/s00428-024-03880-y). [Відкрита копія / Open copy](https://doi.org/10.5281/zenodo.16934570)
+
 ## Подальше наповнення / Further materials
 
 Репозитарій доповнюватиметься новими публікаціями та матеріалами до них.
